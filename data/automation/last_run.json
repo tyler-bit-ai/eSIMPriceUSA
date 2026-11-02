@@ -1,22 +1,42 @@
 {
-  "started_at": "2026-10-26T13:44:15Z",
-  "finished_at": "2026-10-26T14:20:19Z",
-  "status": "partial_success",
-  "published": 4,
-  "total": 5,
+  "started_at": "2026-11-01T23:41:13Z",
+  "finished_at": "2026-11-02T00:30:36Z",
+  "status": "success",
+  "published": 7,
+  "total": 7,
   "blocked_sites": [],
   "retry_rounds": 0,
   "limit": 50,
   "results": [
     {
       "site": "amazon_us",
-      "country": "th",
-      "status": "skipped_low_count",
-      "item_count": 0,
+      "country": "kr",
+      "status": "published",
+      "item_count": 47,
       "failed_count": 0,
-      "reason": "0 < 15 (previous 59)",
+      "reason": "",
+      "previous_count": 49,
+      "duration_s": 244
+    },
+    {
+      "site": "amazon_us",
+      "country": "vn",
+      "status": "published",
+      "item_count": 46,
+      "failed_count": 0,
+      "reason": "",
+      "previous_count": 46,
+      "duration_s": 256
+    },
+    {
+      "site": "amazon_us",
+      "country": "th",
+      "status": "published",
+      "item_count": 46,
+      "failed_count": 0,
+      "reason": "",
       "previous_count": 59,
-      "duration_s": 208
+      "duration_s": 243
     },
     {
       "site": "amazon_us",
@@ -25,28 +45,28 @@
       "item_count": 44,
       "failed_count": 0,
       "reason": "",
-      "previous_count": 34,
-      "duration_s": 251
+      "previous_count": 44,
+      "duration_s": 244
     },
     {
       "site": "amazon_us",
       "country": "hk",
       "status": "published",
-      "item_count": 47,
+      "item_count": 49,
       "failed_count": 0,
       "reason": "",
-      "previous_count": 30,
-      "duration_s": 245
+      "previous_count": 47,
+      "duration_s": 239
     },
     {
       "site": "amazon_us",
       "country": "mo",
       "status": "published",
-      "item_count": 41,
+      "item_count": 44,
       "failed_count": 0,
       "reason": "",
-      "previous_count": 30,
-      "duration_s": 256
+      "previous_count": 41,
+      "duration_s": 243
     },
     {
       "site": "amazon_us",
@@ -55,8 +75,8 @@
       "item_count": 44,
       "failed_count": 0,
       "reason": "",
-      "previous_count": 100,
-      "duration_s": 254
+      "previous_count": 44,
+      "duration_s": 243
     }
   ]
 }

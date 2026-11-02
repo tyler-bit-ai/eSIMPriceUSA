@@ -1,10 +1,10 @@
-﻿{
-    "site":  "amazon_us",
-    "country":  "th",
-    "query":  "",
-    "limit":  100,
-    "source":  "C:\\Codex\\eSIMPriceCollector_USA\\data\\crawls\\out_amazon_us_th_100\\results.jsonl",
-    "crawled_at":  "2026-09-01T01:35:41.5936177Z",
-    "published_at":  "2026-09-01T01:35:41.9318190Z",
-    "item_count":  59
+{
+  "site": "amazon_us",
+  "country": "th",
+  "query": "",
+  "limit": 50,
+  "source": "data/crawls/scheduled_2026-11-01/amazon_us_th/results.jsonl",
+  "crawled_at": "2026-11-02T00:01:16.248765Z",
+  "published_at": "2026-11-02T00:01:16.384718Z",
+  "item_count": 46
 }
