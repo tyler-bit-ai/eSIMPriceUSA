@@ -3,8 +3,8 @@
   "country": "hk",
   "query": "",
   "limit": 50,
-  "source": "data/crawls/scheduled_2026-11-01/amazon_us_hk/results.jsonl",
-  "crawled_at": "2026-11-02T00:15:53.780981Z",
-  "published_at": "2026-11-02T00:15:53.935268Z",
-  "item_count": 49
+  "source": "data/crawls/scheduled_2026-11-15/amazon_us_hk/results.jsonl",
+  "crawled_at": "2026-11-16T05:52:42.697175Z",
+  "published_at": "2026-11-16T05:52:42.825662Z",
+  "item_count": 47
 }
