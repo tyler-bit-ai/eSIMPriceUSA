@@ -1,13 +1,11 @@
 {
-  "started_at": "2026-11-15T23:59:43Z",
-  "finished_at": "2026-11-16T06:04:46Z",
-  "status": "partial_success",
-  "published": 6,
+  "started_at": "2026-11-30T01:59:41Z",
+  "finished_at": "2026-11-30T02:52:53Z",
+  "status": "success",
+  "published": 7,
   "total": 7,
-  "blocked_sites": [
-    "amazon_us"
-  ],
-  "retry_rounds": 2,
+  "blocked_sites": [],
+  "retry_rounds": 0,
   "limit": 50,
   "results": [
     {
@@ -18,72 +16,67 @@
       "failed_count": 0,
       "reason": "",
       "previous_count": 47,
-      "duration_s": 237
+      "duration_s": 253
     },
     {
       "site": "amazon_us",
       "country": "vn",
       "status": "published",
-      "item_count": 40,
+      "item_count": 43,
       "failed_count": 0,
       "reason": "",
-      "previous_count": 46,
-      "duration_s": 249
+      "previous_count": 40,
+      "duration_s": 239
     },
     {
       "site": "amazon_us",
       "country": "th",
       "status": "published",
-      "item_count": 45,
+      "item_count": 49,
       "failed_count": 0,
       "reason": "",
-      "previous_count": 46,
-      "duration_s": 247,
-      "attempts": 2
+      "previous_count": 45,
+      "duration_s": 255
     },
     {
       "site": "amazon_us",
       "country": "tw",
       "status": "published",
-      "item_count": 44,
+      "item_count": 42,
       "failed_count": 0,
       "reason": "",
       "previous_count": 44,
-      "duration_s": 240,
-      "attempts": 2
+      "duration_s": 257
     },
     {
       "site": "amazon_us",
       "country": "hk",
       "status": "published",
-      "item_count": 47,
+      "item_count": 46,
       "failed_count": 0,
       "reason": "",
-      "previous_count": 49,
-      "duration_s": 241,
-      "attempts": 3
+      "previous_count": 47,
+      "duration_s": 246
     },
     {
       "site": "amazon_us",
       "country": "mo",
       "status": "published",
-      "item_count": 41,
+      "item_count": 40,
       "failed_count": 0,
       "reason": "",
-      "previous_count": 44,
-      "duration_s": 244,
-      "attempts": 3
+      "previous_count": 41,
+      "duration_s": 252
     },
     {
       "site": "amazon_us",
       "country": "jp",
-      "status": "blocked",
-      "item_count": 0,
-      "failed_count": 1,
-      "reason": "amazon_us blocked: http_503 at https://www.amazon.com/s?k=eSIM+Japan&page=2",
+      "status": "published",
+      "item_count": 46,
+      "failed_count": 0,
+      "reason": "",
       "previous_count": 44,
-      "duration_s": 4,
-      "attempts": 3
+      "duration_s": 246
     }
   ]
 }

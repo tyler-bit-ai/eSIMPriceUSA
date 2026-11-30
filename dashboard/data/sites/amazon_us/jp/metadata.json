@@ -3,8 +3,8 @@
   "country": "jp",
   "query": "",
   "limit": 50,
-  "source": "data/crawls/scheduled_2026-11-01/amazon_us_jp/results.jsonl",
-  "crawled_at": "2026-11-02T00:30:36.506142Z",
-  "published_at": "2026-11-02T00:30:36.641215Z",
-  "item_count": 44
+  "source": "data/crawls/scheduled_2026-11-30/amazon_us_jp/results.jsonl",
+  "crawled_at": "2026-11-30T02:52:52.910350Z",
+  "published_at": "2026-11-30T02:52:53.081116Z",
+  "item_count": 46
 }
