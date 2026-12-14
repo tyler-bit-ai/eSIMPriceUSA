@@ -3,8 +3,8 @@
   "country": "vn",
   "query": "",
   "limit": 50,
-  "source": "data/crawls/scheduled_2026-11-30/amazon_us_vn/results.jsonl",
-  "crawled_at": "2026-11-30T02:11:39.878007Z",
-  "published_at": "2026-11-30T02:11:40.037965Z",
+  "source": "data/crawls/scheduled_2026-12-14/amazon_us_vn/results.jsonl",
+  "crawled_at": "2026-12-14T09:11:43.987047Z",
+  "published_at": "2026-12-14T09:11:44.156869Z",
   "item_count": 43
 }

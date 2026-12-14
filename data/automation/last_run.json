@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-11-30T01:59:41Z",
-  "finished_at": "2026-11-30T02:52:53Z",
+  "started_at": "2026-12-14T09:00:12Z",
+  "finished_at": "2026-12-14T09:52:30Z",
   "status": "success",
   "published": 7,
   "total": 7,
@@ -12,11 +12,11 @@
       "site": "amazon_us",
       "country": "kr",
       "status": "published",
-      "item_count": 47,
+      "item_count": 49,
       "failed_count": 0,
       "reason": "",
       "previous_count": 47,
-      "duration_s": 253
+      "duration_s": 244
     },
     {
       "site": "amazon_us",
@@ -25,58 +25,58 @@
       "item_count": 43,
       "failed_count": 0,
       "reason": "",
-      "previous_count": 40,
-      "duration_s": 239
+      "previous_count": 43,
+      "duration_s": 233
     },
     {
       "site": "amazon_us",
       "country": "th",
       "status": "published",
-      "item_count": 49,
+      "item_count": 47,
       "failed_count": 0,
       "reason": "",
-      "previous_count": 45,
-      "duration_s": 255
+      "previous_count": 49,
+      "duration_s": 244
     },
     {
       "site": "amazon_us",
       "country": "tw",
       "status": "published",
-      "item_count": 42,
+      "item_count": 43,
       "failed_count": 0,
       "reason": "",
-      "previous_count": 44,
-      "duration_s": 257
+      "previous_count": 42,
+      "duration_s": 236
     },
     {
       "site": "amazon_us",
       "country": "hk",
       "status": "published",
-      "item_count": 46,
+      "item_count": 48,
       "failed_count": 0,
       "reason": "",
-      "previous_count": 47,
-      "duration_s": 246
+      "previous_count": 46,
+      "duration_s": 242
     },
     {
       "site": "amazon_us",
       "country": "mo",
       "status": "published",
-      "item_count": 40,
+      "item_count": 41,
       "failed_count": 0,
       "reason": "",
-      "previous_count": 41,
-      "duration_s": 252
+      "previous_count": 40,
+      "duration_s": 242
     },
     {
       "site": "amazon_us",
       "country": "jp",
       "status": "published",
-      "item_count": 46,
+      "item_count": 48,
       "failed_count": 0,
       "reason": "",
-      "previous_count": 44,
-      "duration_s": 246
+      "previous_count": 46,
+      "duration_s": 236
     }
   ]
 }
