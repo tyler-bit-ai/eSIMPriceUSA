@@ -13,3 +13,4 @@ node_modules/
 image.png
 .ruff_cache/
 data/crawl_all_log.txt
+build/
