@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-14T09:00:12Z",
-  "finished_at": "2026-12-14T09:52:30Z",
+  "started_at": "2026-12-21T23:53:09Z",
+  "finished_at": "2026-12-22T00:47:27Z",
   "status": "success",
   "published": 7,
   "total": 7,
@@ -15,48 +15,48 @@
       "item_count": 49,
       "failed_count": 0,
       "reason": "",
-      "previous_count": 47,
-      "duration_s": 244
+      "previous_count": 49,
+      "duration_s": 239
     },
     {
       "site": "amazon_us",
       "country": "vn",
       "status": "published",
-      "item_count": 43,
+      "item_count": 45,
       "failed_count": 0,
       "reason": "",
       "previous_count": 43,
-      "duration_s": 233
+      "duration_s": 244
     },
     {
       "site": "amazon_us",
       "country": "th",
       "status": "published",
-      "item_count": 47,
+      "item_count": 48,
       "failed_count": 0,
       "reason": "",
-      "previous_count": 49,
-      "duration_s": 244
+      "previous_count": 47,
+      "duration_s": 245
     },
     {
       "site": "amazon_us",
       "country": "tw",
       "status": "published",
-      "item_count": 43,
+      "item_count": 44,
       "failed_count": 0,
       "reason": "",
-      "previous_count": 42,
-      "duration_s": 236
+      "previous_count": 43,
+      "duration_s": 240
     },
     {
       "site": "amazon_us",
       "country": "hk",
       "status": "published",
-      "item_count": 48,
+      "item_count": 50,
       "failed_count": 0,
       "reason": "",
-      "previous_count": 46,
-      "duration_s": 242
+      "previous_count": 48,
+      "duration_s": 247
     },
     {
       "site": "amazon_us",
@@ -65,17 +65,17 @@
       "item_count": 41,
       "failed_count": 0,
       "reason": "",
-      "previous_count": 40,
-      "duration_s": 242
+      "previous_count": 41,
+      "duration_s": 241
     },
     {
       "site": "amazon_us",
       "country": "jp",
       "status": "published",
-      "item_count": 48,
+      "item_count": 47,
       "failed_count": 0,
       "reason": "",
-      "previous_count": 46,
+      "previous_count": 48,
       "duration_s": 236
     }
   ]

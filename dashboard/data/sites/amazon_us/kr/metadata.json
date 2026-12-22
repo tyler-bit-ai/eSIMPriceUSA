@@ -3,8 +3,8 @@
   "country": "kr",
   "query": "",
   "limit": 50,
-  "source": "data/crawls/scheduled_2026-12-14/amazon_us_kr/results.jsonl",
-  "crawled_at": "2026-12-14T09:04:16.698578Z",
-  "published_at": "2026-12-14T09:04:16.801334Z",
+  "source": "data/crawls/scheduled_2026-12-21/amazon_us_kr/results.jsonl",
+  "crawled_at": "2026-12-21T23:57:08.879535Z",
+  "published_at": "2026-12-21T23:57:09.034870Z",
   "item_count": 49
 }
