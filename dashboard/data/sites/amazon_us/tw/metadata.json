@@ -3,8 +3,8 @@
   "country": "tw",
   "query": "",
   "limit": 50,
-  "source": "data/crawls/scheduled_2026-12-21/amazon_us_tw/results.jsonl",
-  "crawled_at": "2026-12-22T00:22:37.031387Z",
-  "published_at": "2026-12-22T00:22:37.190054Z",
-  "item_count": 44
+  "source": "data/crawls/scheduled_2026-12-28/amazon_us_tw/results.jsonl",
+  "crawled_at": "2026-12-28T00:27:23.043660Z",
+  "published_at": "2026-12-28T00:27:23.217836Z",
+  "item_count": 45
 }
